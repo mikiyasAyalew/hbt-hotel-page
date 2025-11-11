@@ -1,0 +1,72 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: #121212; /* dark background */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  color: #eee;
+}
+
+.booking-container {
+  background-color: #1e1e1e; /* dark card */
+  padding: 40px 30px;
+  margin-top: 50px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+  width: 90%;
+  max-width: 500px;
+}
+
+.booking-container h1 {
+  text-align: center;
+  color: #ffd700; /* gold accent for headings */
+}
+
+.booking-container p {
+  text-align: center;
+  color: #ccc;
+  margin-bottom: 30px;
+}
+
+.booking-form label {
+  display: block;
+  margin: 15px 0 5px;
+  font-weight: bold;
+  color: #ccc;
+}
+
+.booking-form input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #555;
+  background-color: #2a2a2a;
+  color: #eee;
+  font-size: 1rem;
+}
+
+.booking-form input:focus {
+  border-color: #ffd700; /* gold focus */
+  outline: none;
+}
+
+.booking-form button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 12px;
+  background-color: #ffd700; /* gold button */
+  color: #1e1e1e;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.booking-form button:hover {
+  background-color: #e6c200;
+  color: #121212;
+}
